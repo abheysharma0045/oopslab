@@ -1,36 +1,25 @@
-# Set 3 CPP
+# Java Coding Set 4
 
-Object Oriented Programming in C++ — CSE 3rd Semester
-
-This repository contains the 10 programs from Coding Set 3.
+This folder contains 10 independent Java programs based on the questions in Java Coding Set 4.
 
 ## Programs
+1. EmployeeSalaryManagement.java — Abstract Employee class and salary calculation.
+2. PaymentProcessingSystem.java — Payment interface with credit card, UPI and cash implementations.
+3. ShapeCalculation.java — Abstract Shape class and Drawable interface.
+4. MultipleInheritanceInterfaces.java — Multiple inheritance using interfaces.
+5. GenericStorage.java — Generic Box<T> class.
+6. GenericMaximum.java — Generic method using Comparable<T>.
+7. WrapperClassesAutoboxing.java — Autoboxing, unboxing, ArrayList and parsing/conversion methods.
+8. BankAccountWithdrawal.java — Withdrawal validation and exception handling.
+9. MultipleExceptionHandling.java — ArithmeticException and InputMismatchException handling.
+10. StudentEligibility.java — Custom InvalidAgeException.
 
-1. Add Two Numbers Using Objects
-2. Find Larger Object
-3. Distance Addition
-4. Bank Account Transfer
-5. Complex Number Operations
-6. Employee Salary Analysis
-7. Rectangle Comparison and Merge
-8. Library Book Exchange System
-9. Shopping Cart Billing System
-10. University Result Processing System
+## Compile and run
+Open a terminal in this folder. Compile one program at a time:
 
-## How to run
+    javac EmployeeSalaryManagement.java
+    java EmployeeSalaryManagement
 
-Compile each program separately with a C++ compiler:
+Replace the filename/class name with the program you want to run. Each file is independent and has its own public class and main method.
 
-```bash
-g++ 01_Add_Two_Numbers_Using_Objects.cpp -o program
-```
-
-On Linux/macOS, run it with `./program`. On Windows, run `program.exe`.
-
-Each `.cpp` file has its own `main()` function, so compile and run one file at a time.
-
-## Notes
-
-- In Program 6, the sample uses three employees.
-- In Program 8 and Program 9, book titles and product names are entered as one word.
-- In Program 10, the grace-mark function applies up to 5 marks per subject, with a maximum total of 20 marks, to a copy of the selected result.
+For MultipleExceptionHandling, enter two integers when prompted.
